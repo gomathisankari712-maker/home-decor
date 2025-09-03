@@ -1,0 +1,642 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f2f2f2;
+}
+body {
+    background-color: #f2f2f2;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #f2f2f2;
+   
+}
+header img{
+    height: 100px;
+    border-radius: 50%;
+    color:rgb(143, 5, 108);
+}
+
+nav{
+    list-style-type: none;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+    
+}
+nav li{
+    display: inline;
+    text-decoration: none;
+    margin: 0 15px;
+    
+}
+nav li a{
+    text-decoration: none;
+    color: rgb(143, 5, 108);
+}
+nav li a:hover {
+    color: rgb(56, 7, 45);;
+
+}
+.col .card {
+    border:3px solid rgb(143, 5, 108);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.col .card:hover {
+    transform: scale(1.03);
+}
+.carousel-image{
+    height: 400px;
+    
+}
+.card-body .card-title {
+    color: rgb(143, 5, 108);
+}
+.marquee-tag-container {
+    padding: 10px;
+    color: rgb(143, 5, 108);
+    font-weight: bold;
+    background-color: #f2f2f2;
+}
+.product-buttons {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.buy-button a {
+    text-decoration: none;
+    color: white;
+    background-color: #8a2be2;
+    padding: 10px 20px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+.buy-button a:hover {
+    color: white;
+    background-color: rgb(56, 7, 45);
+    font-weight: bold;
+}
+.cart-button a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(143, 5, 108);
+    padding: 10px 20px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+.cart-button a:hover {
+    background-color: rgb(56, 7, 45);
+    color: white;
+}
+ .product-page-container {
+            padding: 20px;
+        }
+        .product-page-container .row {
+            align-items: flex-start;
+            height: fit-content;
+            
+        }
+        .product-image-section {
+            text-align: center;
+        }
+        .product-image-section img {
+            max-width: 100%;
+            height: 50%;
+            border-radius: 8px; /* Konjam rounded edges kku */
+            margin-bottom: 20px;
+        }
+        .product-buttons {
+            margin-top: 20px;
+        }
+        .product-buttons button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .product-buttons button:last-child {
+            margin-bottom: 0;
+        }
+        .product-buttons .btn-add-to-cart {
+            background-color: #8a2be2; /* Unga brand color-a use pannunga */
+            color: white;
+        }
+        .product-buttons .btn-add-to-cart a {
+            text-decoration: none;
+            display: inline;
+            color: #333;
+            background-color: #8a2be2;
+        }
+        .product-buttons .btn-buy-now {
+            background-color: #f2f2f2; /* Light background */
+            color: #333;
+            border: 1px solid #ddd;
+        }
+        .details-box, .description-box {
+            background-color: #f2f2f2; /* Light grey background */
+            border-radius: 8px;
+            border-top: none;
+            padding: 20px;
+            margin-bottom: 1rem;
+            border: 2px solid rgb(143, 5, 108);
+
+        }
+        .details-box h3, .description-box h3 {
+            color: rgb(143, 5, 108);
+            margin-bottom: 15px;
+        }
+     .product-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: #f2f2f2;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    border: 2px solid rgb(143, 5, 108);
+}
+
+.product-specifications, .product-details {
+    flex: 1;
+    padding: 20px;
+}
+
+.product-specifications h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    text-align: center;
+}
+
+.product-specifications table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.product-specifications th, .product-specifications td {
+    border: 1px solid black;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.product-specifications th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    color: #555;
+}
+
+.product-details {
+    text-align: center;
+}
+
+.product-name {
+    font-size: 2.2em;
+    color: rgb(143, 5, 108);
+    margin-bottom: 15px;
+}
+
+.product-image img {
+    max-width: 50px;
+    height: auto;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    margin-bottom: 0px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.product-price {
+    font-size: 1.8em;
+    color: rgb(143, 5, 108);
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.shipping-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f2f2f2; /* Light blue background for emphasis */
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.shipping-info .icon {
+    font-size: 1.5em;
+    color: #007bff; /* Blue color for the truck icon */
+    margin-right: 10px;
+}
+
+.shipping-info p {
+    margin: 0;
+    font-size: 1.1em;
+    color: #333;
+    font-weight: bold;
+}
+
+.order-summary {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.order-summary p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.order-summary .buy-now-btn {
+    background-color: #8a2be2;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+.order-summary .buy-now-btn:hover {
+    background-color: rgb(56, 7, 45);
+}  
+ /* Container for the main content */
+main {
+    max-width: 800px;
+    margin: auto;
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 3px solid rgb(143, 5, 108);
+}
+
+/* Heading for the cart */
+h2 {
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #f2f2f2;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Styles for each individual cart item */
+.cart-item {
+    display: flex; /* This is the key to aligning items side-by-side */
+    align-items: center; /* Vertically centers items */
+    justify-content: space-between; /* Spreads items out */
+    border: 2px solid rgb(56, 7, 45);
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #f2f2f2;
+}
+
+/* Styles for the product image container */
+.product-image {
+    flex: 0 0 100px; /* Prevents shrinking and sets a fixed width */
+    height: 100px;
+    border: 1px solid #ccc; /* Matches the square border in your sketch */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Ensures the image fits within the container without distortion */
+}
+
+/* Styles for the product details section */
+.product-details {
+    flex-grow: 1; /* Allows this section to take up available space */
+}
+
+.product-details h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.2em;
+    color: rgb(143, 5, 108);
+}
+
+.product-details p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Styles for the quantity input */
+.quantity {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.quantity label {
+    margin-right: 5px;
+    font-size: 0.9em;
+}
+
+.quantity input {
+    width: 50px;
+    padding: 5px;
+    border: 1px solid rgb(143, 5, 108);
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Styles for the remove button */
+.remove-item button {
+    background-color: rgb(143, 5, 108);
+    color: black;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.remove-item button:hover {
+    background-color: rgb(56, 7, 45);
+}
+.container .welcome {
+    border: 1px solid #8a2be2;
+    color: rgb(143, 5, 108);
+}
+h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: rgb(143, 5, 108);
+}
+
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 20px;
+
+}
+
+section {
+    background: #f2f2f2;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 3px solid rgb(143, 5, 108);
+}
+
+h2 {
+    color: rgb(143, 5, 108); 
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f2f2f2;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 4px solid #8b7355; 
+    border-radius: 4px;
+}
+
+ul li strong {
+    color: #5d4a41;
+}
+
+p {
+    font-size: 1rem;
+}
+
+
+ul li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+section {
+    background: #f2f2f2;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #8b7355;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+/* Specific styles for the Contact Form */
+.contact-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form label {
+    display: block; /* Labels appear on top of the input fields */
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #5d4a41;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%; /* Makes the input fields take up the full width */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect the width */
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    resize: vertical; /* Allows users to resize the text area vertically */
+}
+
+.contact-form button {
+    display: block;
+    width: 100%;
+    background-color: rgb(56, 7, 45);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #8a2be2;
+}
+       
+.footer {
+    background-color: #f2f2f2;
+    text-align: center;
+    color: rgb(143, 5, 108);
+}
+footer {
+  margin-top: 0;
+  padding: 0px 0px;
+  background-color: #f2f2f2;
+}
+
+
+footer .text-content p {
+  color: rgb(143, 5, 108);
+  font-size: 14px;
+  margin-right: 15px;
+  padding: 10px;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: bold;
+}
+@media screen and (max-width: 768px) {
+    /* Header Styles */
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+
+    header img {
+        height: 80px;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        margin: 10px 0;
+    }
+
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    /* Carousel Image */
+    .carousel-image {
+        height: 250px;
+    }
+
+    /* Product Page */
+    .product-page-container .row {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .product-image-section img {
+        height: 300px;
+    }
+
+    /* Product Container */
+    .product-container {
+        flex-direction: column;
+        padding: 20px 10px;
+        margin: 20px auto;
+    }
+
+    .product-specifications table,
+    .product-specifications th,
+    .product-specifications td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .product-specifications th {
+        text-align: center;
+    }
+
+    .product-specifications td {
+        border-top: none;
+    }
+
+    .shipping-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .shipping-info .icon {
+        margin: 0 0 10px 0;
+    }
+
+    /* Cart Page */
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-image {
+        margin: 0 0 15px 0;
+    }
+    
+    .quantity {
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .remove-item {
+        margin-top: 15px;
+    }
+
+    /* Contact Form */
+    .contact-form button {
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    /* General responsive adjustments */
+    .container, main, section {
+        padding: 15px;
+    }
+}
+
+
+
+ 
+
